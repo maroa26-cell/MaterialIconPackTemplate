@@ -1,0 +1,12 @@
+// Source - https://stackoverflow.com/q/28683233
+// Posted by harsh_v, modified by community. See post 'Timeline' for change history
+// Retrieved 2026-07-05, License - CC BY-SA 3.0
+
+...
+WallpaperManager wallpaperManager = WallpaperManager.getInstance (context);
+Bitmap bitmap = BitmapFactory.decodeStream (new FileInputStream (file));
+
+//here @file is fetched from a phone storage
+
+wallpaperManager.setBitmap (bitmap);
+...
